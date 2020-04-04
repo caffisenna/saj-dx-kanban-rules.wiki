@@ -1,0 +1,1 @@
+[back](https://github.com/caffisenna/saj-dx-kanban-rules/wiki/kanban-rule)
